@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test  name="Test1">
+    <classes>
+      <class name="testngfiles.pack.C1"/>
+      <class name="testngfiles.pack.C2"/>
+      <class name="testngfiles.pack.C3"/>
+    </classes>
+  </test> <!-- Test -->
+  <test  name="Test2">
+    <classes>
+      <class name="testngfiles.pack.C1"/>
+      <class name="testngfiles.pack.C2"/>
+      <class name="testngfiles.pack.C3"/>
+    </classes>
+  </test>
+</suite> <!-- Suite -->

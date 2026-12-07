@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suit name="mysuit">
+  <test name="my tests">
+  <classes>
+   <class name="testngfiles.OrangeHrmTest"/>
+   <class name="testngfiles.FirstTestCase"/>
+  </classes>
+  </test>
+</suit>
